@@ -26,12 +26,12 @@
     "rangeF": "87.5% - 95% del 1RM"
   },
   "defaults": {
-    "RDL": 120,
-    "Fuerza c/impulso": 75,
-    "Remo parado": 90,
-    "Sentadillas atrás": 135,
-    "Fza en banco": 100,
-    "Dominadas": 100
+    "RDL": 130,
+    "Fuerza c/impulso": 80,
+    "Remo parado": 100,
+    "Sentadillas atrás": 140,
+    "Fza en banco": 105,
+    "Dominadas": 105
   },
   "workoutDays": [
     {
