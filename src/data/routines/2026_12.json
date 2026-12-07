@@ -1,0 +1,707 @@
+{
+  "month": "2026_12",
+  "warmup": {
+    "exercises": [
+      {
+        "name": "Bisagra",
+        "sets": "6"
+      },
+      {
+        "name": "Lumbares+nado c/disco",
+        "sets": "6"
+      },
+      {
+        "name": "Inclinaciones c/mancuerna",
+        "sets": "4+3"
+      },
+      {
+        "name": "Metida de arranque+empuje",
+        "sets": "4"
+      }
+    ],
+    "totalRounds": 3
+  },
+  "ranges": {
+    "rangeE": "80% - 87.5% del 1RM",
+    "rangeF": "87.5% - 95% del 1RM"
+  },
+  "defaults": {
+    "RDL": 120,
+    "Fuerza c/impulso": 75,
+    "Remo parado": 90,
+    "Sentadillas atrás": 135,
+    "Fza en banco": 100,
+    "Dominadas": 100
+  },
+  "workoutDays": [
+    {
+      "day": 1,
+      "week": 1,
+      "mainExercises": [
+        {
+          "name": "RDL",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "3 reps"
+          },
+          "workingSets": "3x2",
+          "rangeFSets": "1x3"
+        },
+        {
+          "name": "Fuerza c/impulso",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "3 reps"
+          },
+          "workingSets": "3x2",
+          "rangeFSets": "1x3"
+        },
+        {
+          "name": "Remo parado",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "3 reps"
+          },
+          "workingSets": "3x2",
+          "rangeFSets": "1x3"
+        }
+      ],
+      "circuit": [
+        {
+          "name": "Elevación de rodilla c/banda",
+          "reps": "8"
+        },
+        {
+          "name": "Twist pp c/peso",
+          "reps": "12"
+        },
+        {
+          "name": "Empuje+desplazamiento",
+          "reps": "8"
+        },
+        {
+          "name": "Bíceps enroscado TRX",
+          "reps": "6+5"
+        },
+        {
+          "name": "Vuelo frontal c/banda y vuelta 6\"",
+          "reps": "6"
+        }
+      ],
+      "circuitRounds": 3
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "mainExercises": [
+        {
+          "name": "Sentadillas atrás",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "3 reps"
+          },
+          "workingSets": "3x3",
+          "rangeFSets": "1x5"
+        },
+        {
+          "name": "Fza en banco",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "3 reps"
+          },
+          "workingSets": "3x3",
+          "rangeFSets": "1x5"
+        },
+        {
+          "name": "Dominadas",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "3 reps"
+          },
+          "workingSets": "3x3",
+          "rangeFSets": "1x5"
+        }
+      ],
+      "circuit": [
+        {
+          "name": "Dragon flag",
+          "reps": "6"
+        },
+        {
+          "name": "Lumbares tronco+vuelo posterior+frontal",
+          "reps": "5"
+        },
+        {
+          "name": "Apertura 1bb y 1pp suspendido",
+          "reps": "4+3"
+        },
+        {
+          "name": "Bíceps+press 1 rodilla y brazo contrario",
+          "reps": "5+4"
+        },
+        {
+          "name": "Superman invertido",
+          "reps": "20\""
+        }
+      ],
+      "circuitRounds": 3
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "mainExercises": [
+        {
+          "name": "RDL",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "2 reps"
+          },
+          "workingSets": "1x3"
+        },
+        {
+          "name": "Fuerza c/impulso",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "2 reps"
+          },
+          "workingSets": "1x3"
+        },
+        {
+          "name": "Remo parado",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "2 reps"
+          },
+          "workingSets": "1x3"
+        }
+      ],
+      "circuit": [
+        {
+          "name": "Elevación de rodilla c/banda",
+          "reps": "8"
+        },
+        {
+          "name": "Twist pp c/peso",
+          "reps": "12"
+        },
+        {
+          "name": "Empuje+desplazamiento",
+          "reps": "8"
+        },
+        {
+          "name": "Bíceps enroscado TRX",
+          "reps": "6+5"
+        },
+        {
+          "name": "Vuelo frontal c/banda y vuelta 6\"",
+          "reps": "6"
+        }
+      ],
+      "circuitRounds": 3
+    },
+    {
+      "day": 1,
+      "week": 2,
+      "mainExercises": [
+        {
+          "name": "Sentadillas atrás",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x3",
+          "rangeFSets": "1x4"
+        },
+        {
+          "name": "Fza en banco",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x3",
+          "rangeFSets": "1x4"
+        },
+        {
+          "name": "Dominadas",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x3",
+          "rangeFSets": "1x4"
+        }
+      ],
+      "circuit": [
+        {
+          "name": "Dragon flag",
+          "reps": "6"
+        },
+        {
+          "name": "Lumbares tronco+vuelo posterior+frontal",
+          "reps": "5"
+        },
+        {
+          "name": "Apertura 1bb y 1pp suspendido",
+          "reps": "4+3"
+        },
+        {
+          "name": "Bíceps+press 1 rodilla y brazo contrario",
+          "reps": "5+4"
+        },
+        {
+          "name": "Superman invertido",
+          "reps": "20\""
+        }
+      ],
+      "circuitRounds": 3
+    },
+    {
+      "day": 2,
+      "week": 2,
+      "mainExercises": [
+        {
+          "name": "RDL",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x2",
+          "rangeFSets": "1x7"
+        },
+        {
+          "name": "Fuerza c/impulso",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x2",
+          "rangeFSets": "1x7"
+        },
+        {
+          "name": "Remo parado",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x2",
+          "rangeFSets": "1x7"
+        }
+      ],
+      "circuit": [
+        {
+          "name": "Elevación de rodilla c/banda",
+          "reps": "8"
+        },
+        {
+          "name": "Twist pp c/peso",
+          "reps": "12"
+        },
+        {
+          "name": "Empuje+desplazamiento",
+          "reps": "8"
+        },
+        {
+          "name": "Bíceps enroscado TRX",
+          "reps": "6+5"
+        },
+        {
+          "name": "Vuelo frontal c/banda y vuelta 6\"",
+          "reps": "6"
+        }
+      ],
+      "circuitRounds": 3
+    },
+    {
+      "day": 3,
+      "week": 2,
+      "mainExercises": [
+        {
+          "name": "Sentadillas atrás",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "2x3",
+          "rangeFSets": "1x3"
+        },
+        {
+          "name": "Fza en banco",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "2x3",
+          "rangeFSets": "1x3"
+        },
+        {
+          "name": "Dominadas",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "2x3",
+          "rangeFSets": "1x3"
+        }
+      ],
+      "circuit": [
+        {
+          "name": "Dragon flag",
+          "reps": "6"
+        },
+        {
+          "name": "Lumbares tronco+vuelo posterior+frontal",
+          "reps": "5"
+        },
+        {
+          "name": "Apertura 1bb y 1pp suspendido",
+          "reps": "4+3"
+        },
+        {
+          "name": "Bíceps+press 1 rodilla y brazo contrario",
+          "reps": "5+4"
+        },
+        {
+          "name": "Superman invertido",
+          "reps": "20\""
+        }
+      ],
+      "circuitRounds": 3
+    },
+    {
+      "day": 1,
+      "week": 3,
+      "mainExercises": [
+        {
+          "name": "RDL",
+          "warmupSets": {
+            "percentage55": "5 reps",
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "4x2",
+          "rangeFSets": "1x6"
+        },
+        {
+          "name": "Fuerza c/impulso",
+          "warmupSets": {
+            "percentage55": "5 reps",
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "4x2",
+          "rangeFSets": "1x6"
+        },
+        {
+          "name": "Remo parado",
+          "warmupSets": {
+            "percentage55": "5 reps",
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "4x2",
+          "rangeFSets": "1x6"
+        }
+      ],
+      "circuit": [
+        {
+          "name": "Elevación de rodilla c/banda",
+          "reps": "8"
+        },
+        {
+          "name": "Twist pp c/peso",
+          "reps": "12"
+        },
+        {
+          "name": "Empuje+desplazamiento",
+          "reps": "8"
+        },
+        {
+          "name": "Bíceps enroscado TRX",
+          "reps": "6+5"
+        },
+        {
+          "name": "Vuelo frontal c/banda y vuelta 6\"",
+          "reps": "6"
+        }
+      ],
+      "circuitRounds": 3
+    },
+    {
+      "day": 2,
+      "week": 3,
+      "mainExercises": [
+        {
+          "name": "Sentadillas atrás",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x2",
+          "rangeFSets": "1x8"
+        },
+        {
+          "name": "Fza en banco",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x2",
+          "rangeFSets": "1x8"
+        },
+        {
+          "name": "Dominadas",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x2",
+          "rangeFSets": "1x8"
+        }
+      ],
+      "circuit": [
+        {
+          "name": "Dragon flag",
+          "reps": "6"
+        },
+        {
+          "name": "Lumbares tronco+vuelo posterior+frontal",
+          "reps": "5"
+        },
+        {
+          "name": "Apertura 1bb y 1pp suspendido",
+          "reps": "4+3"
+        },
+        {
+          "name": "Bíceps+press 1 rodilla y brazo contrario",
+          "reps": "5+4"
+        },
+        {
+          "name": "Superman invertido",
+          "reps": "20\""
+        }
+      ],
+      "circuitRounds": 3
+    },
+    {
+      "day": 3,
+      "week": 3,
+      "mainExercises": [
+        {
+          "name": "RDL",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x3",
+          "rangeFSets": "1x5"
+        },
+        {
+          "name": "Fuerza c/impulso",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x3",
+          "rangeFSets": "1x5"
+        },
+        {
+          "name": "Remo parado",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x3",
+          "rangeFSets": "1x5"
+        }
+      ],
+      "circuit": [
+        {
+          "name": "Elevación de rodilla c/banda",
+          "reps": "8"
+        },
+        {
+          "name": "Twist pp c/peso",
+          "reps": "12"
+        },
+        {
+          "name": "Empuje+desplazamiento",
+          "reps": "8"
+        },
+        {
+          "name": "Bíceps enroscado TRX",
+          "reps": "6+5"
+        },
+        {
+          "name": "Vuelo frontal c/banda y vuelta 6\"",
+          "reps": "6"
+        }
+      ],
+      "circuitRounds": 3
+    },
+    {
+      "day": 1,
+      "week": 4,
+      "mainExercises": [
+        {
+          "name": "Sentadillas atrás",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x2",
+          "rangeFSets": "1x8"
+        },
+        {
+          "name": "Fza en banco",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x2",
+          "rangeFSets": "1x8"
+        },
+        {
+          "name": "Dominadas",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "4 reps"
+          },
+          "workingSets": "3x2",
+          "rangeFSets": "1x8"
+        }
+      ],
+      "circuit": [
+        {
+          "name": "Dragon flag",
+          "reps": "6"
+        },
+        {
+          "name": "Lumbares tronco+vuelo posterior+frontal",
+          "reps": "5"
+        },
+        {
+          "name": "Apertura 1bb y 1pp suspendido",
+          "reps": "4+3"
+        },
+        {
+          "name": "Bíceps+press 1 rodilla y brazo contrario",
+          "reps": "5+4"
+        },
+        {
+          "name": "Superman invertido",
+          "reps": "20\""
+        }
+      ],
+      "circuitRounds": 3
+    },
+    {
+      "day": 2,
+      "week": 4,
+      "mainExercises": [
+        {
+          "name": "RDL",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "3 reps"
+          },
+          "workingSets": "2x2"
+        },
+        {
+          "name": "Fuerza c/impulso",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "3 reps"
+          },
+          "workingSets": "2x2"
+        },
+        {
+          "name": "Remo parado",
+          "warmupSets": {
+            "percentage65": "4 reps",
+            "percentage75": "3 reps"
+          },
+          "workingSets": "2x2"
+        }
+      ],
+      "circuit": [
+        {
+          "name": "Elevación de rodilla c/banda",
+          "reps": "8"
+        },
+        {
+          "name": "Twist pp c/peso",
+          "reps": "12"
+        },
+        {
+          "name": "Empuje+desplazamiento",
+          "reps": "8"
+        },
+        {
+          "name": "Bíceps enroscado TRX",
+          "reps": "6+5"
+        },
+        {
+          "name": "Vuelo frontal c/banda y vuelta 6\"",
+          "reps": "6"
+        }
+      ],
+      "circuitRounds": 3
+    },
+    {
+      "day": 3,
+      "week": 4,
+      "mainExercises": [
+        {
+          "name": "Sentadillas atrás",
+          "warmupSets": {
+            "percentage55": "4 reps",
+            "percentage65": "4 reps",
+            "percentage75": "3 reps"
+          },
+          "workingSets": "1 rep"
+        },
+        {
+          "name": "Fza en banco",
+          "warmupSets": {
+            "percentage55": "4 reps",
+            "percentage65": "4 reps",
+            "percentage75": "3 reps"
+          },
+          "workingSets": "1 rep"
+        },
+        {
+          "name": "Dominadas",
+          "warmupSets": {
+            "percentage55": "4 reps",
+            "percentage65": "4 reps",
+            "percentage75": "3 reps"
+          },
+          "workingSets": "1 rep"
+        }
+      ],
+      "circuit": [
+        {
+          "name": "Dragon flag",
+          "reps": "6"
+        },
+        {
+          "name": "Lumbares tronco+vuelo posterior+frontal",
+          "reps": "5"
+        },
+        {
+          "name": "Apertura 1bb y 1pp suspendido",
+          "reps": "4+3"
+        },
+        {
+          "name": "Bíceps+press 1 rodilla y brazo contrario",
+          "reps": "5+4"
+        },
+        {
+          "name": "Superman invertido",
+          "reps": "20\""
+        }
+      ],
+      "circuitRounds": 3
+    }
+  ]
+}
